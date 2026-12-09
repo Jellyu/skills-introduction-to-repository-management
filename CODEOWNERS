@@ -1,0 +1,6 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @Jellyu
+/src/backend/database.py      @Jellyu
+/src/backend/routers/auth.py  @Jellyu
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @Jellyu
